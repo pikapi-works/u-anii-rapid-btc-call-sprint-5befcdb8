@@ -6,9 +6,9 @@ network, no clock, no randomness.
 from pathlib import Path
 
 TEXT = (
-    "Bitcoin bounces to $48,500 by Tuesday: the sub-$46,000 flush cleared "
-    "leveraged longs, and dip buyers are already stepping in \u2014 dead-cat "
-    "structure, but the squeeze comes first.\n"
+    "Bitcoin bounces to $48,500 by Tuesday: sub-$46,000 flush cleared "
+    "leveraged longs, dip buyers stepping in \u2014 dead-cat "
+    "structure, but squeeze comes first.\n"
 )
 
 
